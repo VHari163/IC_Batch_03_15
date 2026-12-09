@@ -44,6 +44,7 @@ public class t1{
         }
         System.out.println("Sum : "+sum1);
         double avg = (double)sum1/n3;
+        System.out.println("Average : "+avg);
         //O(n)
 
         //4.
@@ -62,7 +63,7 @@ public class t1{
                 odd++;
             }
         }
-        System.out.println("Sum : "+even+"\n odd : "+odd);
+        System.out.println("Even : "+even+"\n odd : "+odd);
         //O(n)
 
         //5.
@@ -78,7 +79,7 @@ public class t1{
                 largest = arr9[i];
             }
         }
-        System.out.println("Sum : "+largest);
+        System.out.println("Largest : "+largest);
         //O(n)
 
         //6.
@@ -94,7 +95,7 @@ public class t1{
                 smallest = arr8[i];
             }
         }
-        System.out.println("Sum : "+smallest);
+        System.out.println("Smallest : "+smallest);
         //O(n)
 
         //7.
@@ -110,6 +111,7 @@ public class t1{
         for(int i = 0;i<n7;i++){
             if(arr7[i] == target){
                 got = true;
+                break;
             }
         }
         if(got){
@@ -148,13 +150,13 @@ public class t1{
         for(int i = 0;i<n5;i++){
             arr5[i] = sc.nextInt();
         }
-        for(int i =arr.length;i>0;i--){
+        for(int i =arr5.length-1;i>=0;i--){
             System.out.println(arr5[i]);
         }
         //O(n)
 
         //10.
-        int[] copy = Arrays.copyOf(arr5, 4);
+        int[] copy = Arrays.copyOf(arr5, arr5.length);
         for(int i =0;i<copy.length;i++){
             System.out.println(copy[i]);
         }
